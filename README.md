@@ -1,6 +1,6 @@
 # Python Video Frame Extractor & Image Converter
 
-A comprehensive GUI application for extracting frames from videos and converting image formats with support for HEIC/HEIF files.
+Basic GUI application (python script) for extracting frames from videos and converting image formats with support for HEIC/HEIF files.
 
 ## Features
 
