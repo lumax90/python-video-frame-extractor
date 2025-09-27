@@ -1,0 +1,22 @@
+# Python Video Frame Extractor Dependencies
+
+# Note: tkinter is built-in with Python and doesn't need to be installed
+
+# Video Processing
+opencv-python==4.8.1.78
+Pillow==10.0.1
+pillow-heif>=1.1.0
+
+# File Operations
+pathos==0.3.1
+
+# Progress Tracking
+tqdm==4.66.1
+
+# System Operations
+psutil==5.9.6
+
+# Note: ffmpeg must be installed separately on the system
+# For macOS: brew install ffmpeg
+# For Windows: Download from https://ffmpeg.org/download.html
+# For Linux: sudo apt-get install ffmpeg
